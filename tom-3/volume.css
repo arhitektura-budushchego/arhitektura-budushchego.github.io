@@ -17,3 +17,17 @@ body:not([data-reading-mode="plain"]) .source-text>p{text-indent:1.5em;margin:0;
 .source-text td, .source-text th { border: 1px solid var(--line); padding: .4em .55em; text-align: left; }
 .source-text td p, .source-text th p { margin: 0; }
 .source-text { overflow-wrap: anywhere; }
+
+.dedication-page {
+  display: grid;
+  min-height: 80vh;
+  place-items: center;
+  text-align: center;
+}
+.dedication-page p {
+  margin: 0;
+  text-indent: 0;
+}
+@media print {
+  .dedication-page { break-before: page; break-after: page; }
+}

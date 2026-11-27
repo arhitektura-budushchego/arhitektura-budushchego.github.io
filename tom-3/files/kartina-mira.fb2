@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <FictionBook xmlns="http://www.gribuser.ru/xml/fictionbook/2.0" xmlns:l="http://www.w3.org/1999/xlink">
-<description>
+<stylesheet type="text/css">section#dedication > p { text-align: center; text-indent: 0; margin-top: 9em; }</stylesheet>
+    <description>
     <title-info>
         <genre>antique</genre>
         <author><first-name>Олег</first-name><last-name>Боголюбов</last-name></author>
@@ -19,6 +20,7 @@
     </publish-info>
 </description>
 <body>
+    <section id="dedication"><p><emphasis>Посвящается моим детям</emphasis></p></section>
 <section>
 <p><strong>От автора</strong></p>
 <p>В первых двух томах «Архитектуры будущего» мы говорили о том, каким призван стать человек и каким может стать человеческое общество, если в основание его жизни положить Евангелие.</p>
