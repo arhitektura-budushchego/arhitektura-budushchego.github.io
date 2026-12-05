@@ -52,9 +52,7 @@ jobs:
         run: |
           for attempt in 1 2 3 4 5 6; do
             if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=github-pages" \
-              --jq '.artifacts[] | select(.name == "github-pages" and (.expired | not)) | .id' | grep -Eq '^[0-9]+
-        id: deployment
-; then
+              --jq '.artifacts[] | select(.name == "github-pages" and (.expired | not)) | .id' | grep -Eq '^[0-9]+$'; then
               exit 0
             fi
             sleep 5
